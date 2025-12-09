@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tv-69f5ef95.zappy5.app/sitemap.xml
